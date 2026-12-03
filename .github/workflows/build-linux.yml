@@ -16,7 +16,7 @@ concurrency:
 
 jobs:
   linux:
-    uses: tnt-coders/ci-workflows/.github/workflows/cpp-cmake-conan-build.yml@v1.0.6
+    uses: tnt-coders/ci-workflows/.github/workflows/cpp-cmake-conan-build.yml@v2.1.1
     with:
       os: ubuntu-latest
       lint: true

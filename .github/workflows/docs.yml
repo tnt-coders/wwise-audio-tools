@@ -16,7 +16,7 @@ concurrency:
 
 jobs:
   docs:
-    uses: tnt-coders/ci-workflows/.github/workflows/cpp-cmake-conan-docs.yml@v1.0.6
+    uses: tnt-coders/ci-workflows/.github/workflows/cpp-cmake-conan-docs.yml@v2.1.1
     permissions:
       contents: read
       pages: write
